@@ -13,13 +13,14 @@
 ![taken photo](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Lesson4/Documentation/Taking_Photo.JPG)
 
 # Audio Recording:
-[Java code]
-(https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Lesson4/AndroidHardware/app/src/main/java/com/example/vijaya/androidhardware/AudioRecordingActivity.java)
+[Recording](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Lesson4/AndroidHardware/app/src/main/java/com/example/vijaya/androidhardware/AudioRecordingActivity.java)
 
 ![Recording page](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Lesson4/Documentation/Recording.JPG)
 
 
 
 # Storing data to Device:
-[Java code](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Lesson4/AndroidHardware/app/src/main/java/com/example/vijaya/androidhardware/StorageActivity.java)
+[java code](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Lesson4/AndroidHardware/app/src/main/java/com/example/vijaya/androidhardware/StorageActivity.java)
+
+
 ![storing](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Lesson4/Documentation/Storage.JPG)

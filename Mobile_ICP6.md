@@ -17,6 +17,8 @@ hello from the user:
 ![](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Icp%206/Documentation/hello_from_speaker.JPG)
 
 Asking name from app and Answer from user:
+
+
 Here i have said to the user that "My name is Moqbull Hossen". But it realize "maqbool Hassan" instead of "Moqbull Hossen"
 
 ![](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Icp%206/Documentation/select_name.JPG)

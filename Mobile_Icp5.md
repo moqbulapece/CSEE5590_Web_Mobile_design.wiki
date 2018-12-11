@@ -25,6 +25,6 @@
 # Welcome page:
 ![home page](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Icp5/Documentation/fire_home.JPG)
 
-# Sign up:
+# Sign up:    # sign in![](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Icp5/Documentation/Firebase_login.JPG)
 ![](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Icp5/Documentation/fire_signup.JPG)
 

@@ -25,3 +25,6 @@ Output:
 # Welcome page:
 ![home page](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Icp5/Documentation/fire_home.JPG)
 
+#Sign up:
+![](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Icp5/Documentation/fire_signup.JPG)
+

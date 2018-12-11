@@ -60,7 +60,7 @@
 
 # Input for Employer information:
 
-![](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Icp5/Documentation/sq_employee.JPG)
+![](https://github.com/moqbulapece/CSEE5590_Web_Mobile_design/blob/master/Mobile_Icp5/Documentation/sq_employer.JPG)
 
 
 # Input for Employee information:
